@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kategorijas - Grāmatu Katalogs</title>
+    <link rel="stylesheet" href="src/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <i class="fas fa-book"></i>
+                    <span>Grāmatu Katalogs</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Sākums</a>
+                <div class="nav-item dropdown">
+                    <a href="kategorijas.html" class="nav-link active">Kategorijas <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#fantastika">Fantastika</a>
+                        <a href="#detektivi">Detektīvi</a>
+                        <a href="#romani">Romāni</a>
+                        <a href="#dzeja">Dzeja</a>
+                    </div>
+                </div>
+                <a href="populāras.html" class="nav-link">Populārās</a>
+                <a href="par-mums.html" class="nav-link">Par mums</a>
+                <a href="kontakti.html" class="nav-link">Kontakti</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Grāmatu Kategorijas</h1>
+                <p>Izpētiet mūsu plašo grāmatu klāstu dažādās kategorijās</p>
+            </div>
+        </section>
+
+        <section class="categories-list">
+            <div class="container">
+                <div class="category-cards">
+                    <div id="fantastika" class="category-detail">
+                        <div class="category-header">
+                            <div class="category-info">
+                                <h2><i class="fas fa-rocket"></i> Fantastika</h2>
+                                <p>1,245 grāmatas</p>
+                            </div>
+                            <div class="category-stats">
+                                <span class="stat">Populārākā: "Zvaigžņu ceļš"</span>
+                                <span class="stat">Jaunākā: 2021. gads</span>
+                            </div>
+                        </div>
+                        <div class="books-grid" id="fantasy-books">
+                        </div>
+                    </div>
+
+                    <div id="detektivi" class="category-detail">
+                        <div class="category-header">
+                            <div class="category-info">
+                                <h2><i class="fas fa-search"></i> Detektīvi</h2>
+                                <p>856 grāmatas</p>
+                            </div>
+                            <div class="category-stats">
+                                <span class="stat">Populārākā: "Nakts ēnā"</span>
+                                <span class="stat">Jaunākā: 2024. gads</span>
+                            </div>
+                        </div>
+                        <div class="books-grid" id="mystery-books">
+                        </div>
+                    </div>
+
+                    <div id="romani" class="category-detail">
+                        <div class="category-header">
+                            <div class="category-info">
+                                <h2><i class="fas fa-heart"></i> Romāni</h2>
+                                <p>2,134 grāmatas</p>
+                            </div>
+                            <div class="category-stats">
+                                <span class="stat">Populārākā: "Mīlestības vārdā"</span>
+                                <span class="stat">Jaunākā: 2023. gads</span>
+                            </div>
+                        </div>
+                        <div class="books-grid" id="romance-books">
+                        </div>
+                    </div>
+
+                    <div id="dzeja" class="category-detail">
+                        <div class="category-header">
+                            <div class="category-info">
+                                <h2><i class="fas fa-feather"></i> Dzeja</h2>
+                                <p>523 grāmatas</p>
+                            </div>
+                            <div class="category-stats">
+                                <span class="stat">Populārākā: "Dziesmas vējā"</span>
+                                <span class="stat">Jaunākā: 2025. gads</span>
+                            </div>
+                        </div>
+                        <div class="books-grid" id="poetry-books">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Grāmatu Katalogs</h3>
+                    <p>Jūsu uzticamais partneris grāmatu meklēšanā un atklāšanā kopš 2010. gada.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Ātrās saites</h3>
+                    <a href="index.html">Sākums</a>
+                    <a href="kategorijas.html">Kategorijas</a>
+                    <a href="populāras.html">Populārās</a>
+                    <a href="par-mums.html">Par mums</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontakti</h3>
+                    <a href="kontakti.html">Sazināties ar mums</a>
+                    <a href="kontakti.html#atbalsts">Tehniskā atbalsta</a>
+                    <a href="kontakti.html#partneri">Partnerības</a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Grāmatu Katalogs. Visas tiesības aizsargātas.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="src/js/script.js"></script>
+</body>
+</html>

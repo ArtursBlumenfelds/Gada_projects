@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grāmatu Katalogs</title>
+    <link rel="stylesheet" href="src/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-book"></i>
+                <span>Grāmatu Katalogs</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Sākums</a>
+                <div class="nav-item dropdown">
+                    <a href="Kategorijas.html" class="nav-link">Kategorijas <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#">Fantastika</a>
+                        <a href="#">Detektīvi</a>
+                        <a href="#">Romāni</a>
+                        <a href="#">Dzeja</a>
+                    </div>
+                </div>
+                <a href="#" class="nav-link">Populārās</a>
+                <a href="#" class="nav-link">Par mums</a>
+                <a href="#" class="nav-link">Kontakti</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="search-section">
+        <div class="container">
+            <h1>Atrodiet savu nākamo lasāmo grāmatu</h1>
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Meklēt pēc nosaukuma, autora vai žanra...">
+                <button id="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="books-grid" id="books-grid">
+        </section>
+    </main>
+
+    <section class="contact-section">
+        <div class="container">
+            <h2>Sazināties ar mums</h2>
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Vārds</label>
+                    <input type="text" id="name" name="name">
+                    <span class="error-message" id="name-error"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">E-pasts</label>
+                    <input type="email" id="email" name="email">
+                    <span class="error-message" id="email-error"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Ziņojums</label>
+                    <textarea id="message" name="message" rows="5"></textarea>
+                    <span class="error-message" id="message-error"></span>
+                </div>
+                
+                <button type="submit" class="submit-btn">Sūtīt ziņojumu</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body">
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Grāmatu Katalogs. Visas tiesības aizsargātas.</p>
+        </div>
+    </footer>
+
+    <script src="src/js/script.js"></script>
+</body>
+</html>
